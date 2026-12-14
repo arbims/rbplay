@@ -1,0 +1,182 @@
+/* Forme seulement. Les couleurs viennent du thème GTK (Yaru sur Ubuntu). */
+.brand {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.library-card {
+  background-color: @theme_base_color;
+  color: @theme_text_color;
+  border-radius: 18px;
+  border: 1px solid @borders;
+}
+
+.library-title,
+.empty-title,
+.now-title {
+  font-weight: 700;
+}
+
+.library-title {
+  font-size: 22px;
+}
+
+.empty-title {
+  font-size: 20px;
+}
+
+.column-header {
+  border-bottom: 1px solid @borders;
+}
+
+.column-title {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+window.musique row {
+  border-radius: 12px;
+}
+
+window.musique row:hover {
+  background-color: alpha(@theme_fg_color, 0.06);
+}
+
+window.musique row:selected {
+  background-color: alpha(@theme_selected_bg_color, 0.16);
+}
+
+window.musique row.playing label.track-title,
+window.musique row.playing label.index {
+  color: @theme_selected_bg_color;
+}
+
+label.track-title {
+  font-weight: 600;
+}
+
+label.time {
+  font-family: monospace;
+}
+
+.video-stage {
+  background-color: black;
+  border-radius: 18px;
+  margin-bottom: 12px;
+}
+
+.video-stage picture {
+  background-color: black;
+}
+
+.video-stage.expanded {
+  border-radius: 0;
+  margin-bottom: 0;
+}
+
+button.video-expand.flat {
+  background-color: alpha(black, 0.62);
+  color: white;
+  border-radius: 20px;
+  padding: 6px;
+  min-width: 16px;
+  min-height: 16px;
+}
+
+button.video-expand.flat:hover {
+  background-color: alpha(white, 0.24);
+}
+
+.player-bar {
+  background-color: @theme_bg_color;
+  border-top: 1px solid @borders;
+  padding: 12px 20px 16px;
+}
+
+.now-title {
+  font-size: 15px;
+}
+
+.cover {
+  background-color: @theme_selected_bg_color;
+  border-radius: 12px;
+  min-width: 48px;
+  min-height: 48px;
+}
+
+window.musique .cover label {
+  color: @theme_selected_fg_color;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.cover picture {
+  border-radius: 12px;
+}
+
+window.musique headerbar button.add-tracks {
+  border: 1px solid @theme_selected_bg_color;
+  border-radius: 999px;
+  padding: 4px 14px;
+  background-color: transparent;
+  color: @theme_selected_bg_color;
+}
+
+window.musique headerbar button.add-tracks:hover {
+  background-color: alpha(@theme_selected_bg_color, 0.12);
+}
+
+window.musique headerbar button.add-tracks label {
+  color: @theme_selected_bg_color;
+  font-weight: 600;
+}
+
+button.flat.transport {
+  border-radius: 999px;
+  min-width: 42px;
+  min-height: 42px;
+  padding: 8px;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+button.flat.transport:hover {
+  background-color: alpha(@theme_fg_color, 0.08);
+}
+
+button.flat.transport.toggled {
+  color: @theme_selected_bg_color;
+  background-color: alpha(@theme_selected_bg_color, 0.16);
+}
+
+button.flat.play-toggle {
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+  border-radius: 999px;
+  min-width: 56px;
+  min-height: 56px;
+  padding: 10px;
+  border: none;
+  box-shadow: none;
+}
+
+button.flat.play-toggle:hover {
+  background-color: shade(@theme_selected_bg_color, 1.12);
+}
+
+.player-bar scale trough {
+  background-color: alpha(@theme_fg_color, 0.15);
+  border-radius: 999px;
+  min-height: 6px;
+}
+
+.player-bar scale highlight {
+  background-color: @theme_selected_bg_color;
+  border-radius: 999px;
+}
+
+.player-bar scale slider {
+  background-color: @theme_selected_bg_color;
+  border-radius: 50%;
+}
