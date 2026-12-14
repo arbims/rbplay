@@ -1,5 +1,7 @@
 # rbplay
 
+<img src="assets/rbplay.svg" alt="Icône rbplay" width="96">
+
 Lecteur desktop Ruby avec GTK 4. Ajoutez des morceaux, cherchez dans la liste,
 puis pilotez la lecture avec les boutons précédent, lecture / pause, stop et suivant.
 Le volume se règle avec le curseur à droite de la barre. Le haut-parleur coupe le son.
@@ -18,7 +20,7 @@ Sur Ubuntu, c'est Yaru, y compris la couleur d'accent choisie dans les paramètr
 
 ## Installer
 
-Depuis un clone GitHub :
+Depuis un clone GitHub, sur Ubuntu ou Debian :
 
 ```sh
 git clone <adresse-du-dépôt>
@@ -26,12 +28,13 @@ cd rbplay
 ./install.sh
 ```
 
+S'il manque des paquets, le script demande le mot de passe administrateur et installe Ruby, les outils de compilation, GTK 4, PulseAudio et FFmpeg (`ffmpeg` et `ffprobe`). Il installe ensuite les gems dans le dossier personnel, et compile le petit programme qui coupe le son dès la pause.
+
 rbplay apparaît dans la grille GNOME, avec son icône. On peut aussi le lancer avec la commande `rbplay`.
 
-FFmpeg doit fournir `ffmpeg` et `ffprobe` dans le `PATH`. Le son sort par PulseAudio. GTK 4 est requis.
-Pour la pause immédiate, `gcc` et la bibliothèque PulseAudio servent à compiler un petit programme au moment de l'installation.
-
 ## Lancer sans installer
+
+Ruby, GTK 4, PulseAudio et FFmpeg doivent déjà être installés. Ensuite :
 
 ```sh
 bundle install
